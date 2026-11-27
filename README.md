@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/019ff645-c897-7d17-a979-3f9774ca652c
 
 # Papers
 
-The 30 most recent of 466 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 467 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                                      | Source      |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-11-25T17:29:33+00:00 | arxiv:2611.34760v1 | [One Model, Many Modes: Evolving System Prompt Ensembles for Creative Generation](papers/arxiv-2611-34760v1--508b343b375a.md)                                                                              | arxiv       |
 | 2026-11-20T07:28:45+00:00 | arxiv:2611.27229v1 | [Prune to Expand: Training Prompt Enhancers with Less to Imitate](papers/arxiv-2611-27229v1--d0c9dffcb852.md)                                                                                              | arxiv       |
 | 2026-11-17T11:22:27+00:00 | arxiv:2611.22605v1 | [Simplicity Goes Far: Auditing Prompt Optimizers with Demonstration-Conditioned Prompt Search](papers/arxiv-2611-22605v1--408a23dd3c27.md)                                                                 | arxiv       |
 | 2026-11-15T17:45:49+00:00 | arxiv:2611.20156v1 | [Risk-certified prompt optimization for LLM-as-a-judge guardrails](papers/arxiv-2611-20156v1--82df10ed72ae.md)                                                                                             | arxiv       |
@@ -42,7 +43,6 @@ The 30 most recent of 466 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-09-30T15:13:40+00:00 | arxiv:2609.39927v1 | [AdaGEPA: Adaptive Feedback Allocation for Reflective Prompt Optimization](papers/arxiv-2609-39927v1--16abc8accaf6.md)                                                                                     | arxiv       |
 | 2026-09-30T14:25:55+00:00 | arxiv:2610.00416v2 | [Benchmarking Prompt Optimization of Large Language Models With Chess](papers/arxiv-2610-00416v2--77f0b7bb3051.md)                                                                                         | arxiv       |
 | 2026-09-29T00:00:00+00:00 | arxiv:2609.38593   | [Prompt2Skill: Unsupervised Skill Optimization From Natural Language Instructions](papers/arxiv-2609-38593--a3a304bf0117.md)                                                                               | huggingface |
-| 2026-09-28T08:05:12+00:00 | arxiv:2609.34540v2 | [APOLO: Automatic Prompt Optimization for Ontology Learning](papers/arxiv-2609-34540v2--a2918b08f500.md)                                                                                                   | arxiv       |
 
 <!-- papers-index:end -->
 
