@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/019ff645-c897-7d17-a979-3f9774ca652c
 
 # Papers
 
-The 30 most recent of 468 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 469 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                                      | Source |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-11-26T13:15:28+00:00 | arxiv:2611.36061v1 | [Simplicity is Enough: ReAct Agents for Prompt Optimization](papers/arxiv-2611-36061v1--83b63ce4fc32.md)                                                                                                   | arxiv  |
 | 2026-11-25T22:38:00+00:00 | arxiv:2611.35282v1 | [Prompt Optimization Makes Reward Hacking Legible](papers/arxiv-2611-35282v1--44130d3544db.md)                                                                                                             | arxiv  |
 | 2026-11-25T17:29:33+00:00 | arxiv:2611.34760v1 | [One Model, Many Modes: Evolving System Prompt Ensembles for Creative Generation](papers/arxiv-2611-34760v1--508b343b375a.md)                                                                              | arxiv  |
 | 2026-11-20T07:28:45+00:00 | arxiv:2611.27229v1 | [Prune to Expand: Training Prompt Enhancers with Less to Imitate](papers/arxiv-2611-27229v1--d0c9dffcb852.md)                                                                                              | arxiv  |
@@ -42,7 +43,6 @@ The 30 most recent of 468 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-10-05T01:34:14+00:00 | arxiv:2610.05671v3 | [How Should a Prompt Optimizer Spend a Tight Budget? BudgetAPO with Noise-Adaptive Evaluation](papers/arxiv-2610-05671v3--83b8d8976d48.md)                                                                 | arxiv  |
 | 2026-09-30T17:59:56+00:00 | arxiv:2609.40361v1 | [Ranking-Aware Prompt Optimization for Multimodal Clinical Diagnosis](papers/arxiv-2609-40361v1--10531682b91f.md)                                                                                          | arxiv  |
 | 2026-09-30T15:13:40+00:00 | arxiv:2609.39927v1 | [AdaGEPA: Adaptive Feedback Allocation for Reflective Prompt Optimization](papers/arxiv-2609-39927v1--16abc8accaf6.md)                                                                                     | arxiv  |
-| 2026-09-30T14:25:55+00:00 | arxiv:2610.00416v2 | [Benchmarking Prompt Optimization of Large Language Models With Chess](papers/arxiv-2610-00416v2--77f0b7bb3051.md)                                                                                         | arxiv  |
 
 <!-- papers-index:end -->
 
