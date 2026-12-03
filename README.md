@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/019ff645-c897-7d17-a979-3f9774ca652c
 
 # Papers
 
-The 30 most recent of 469 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 471 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                                      | Source |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-01T19:49:38+00:00 | arxiv:2612.02673v1 | [DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search](papers/arxiv-2612-02673v1--faa083f215fd.md)                                          | arxiv  |
+| 2026-11-30T10:19:10+00:00 | arxiv:2611.40858v1 | [Inflated, Deflated, Model-Specific: What a Worst-Group Gain from Prompt Optimization Measures](papers/arxiv-2611-40858v1--648a54968d8d.md)                                                                | arxiv  |
 | 2026-11-26T13:15:28+00:00 | arxiv:2611.36061v1 | [Simplicity is Enough: ReAct Agents for Prompt Optimization](papers/arxiv-2611-36061v1--83b63ce4fc32.md)                                                                                                   | arxiv  |
 | 2026-11-25T22:38:00+00:00 | arxiv:2611.35282v1 | [Prompt Optimization Makes Reward Hacking Legible](papers/arxiv-2611-35282v1--44130d3544db.md)                                                                                                             | arxiv  |
 | 2026-11-25T17:29:33+00:00 | arxiv:2611.34760v1 | [One Model, Many Modes: Evolving System Prompt Ensembles for Creative Generation](papers/arxiv-2611-34760v1--508b343b375a.md)                                                                              | arxiv  |
@@ -41,8 +43,6 @@ The 30 most recent of 469 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-10-06T14:15:44+00:00 | arxiv:2610.08405v1 | [Learning from Failures: A Failure-Driven Prompt Refinement for LLM-Based Vulnerability Analysis](papers/arxiv-2610-08405v1--7599ca471623.md)                                                              | arxiv  |
 | 2026-10-06T02:59:54+00:00 | arxiv:2610.07663v1 | [Joint Workflow and Prompt Optimization for User Behavior Simulation](papers/arxiv-2610-07663v1--b116182f41bb.md)                                                                                          | arxiv  |
 | 2026-10-05T01:34:14+00:00 | arxiv:2610.05671v3 | [How Should a Prompt Optimizer Spend a Tight Budget? BudgetAPO with Noise-Adaptive Evaluation](papers/arxiv-2610-05671v3--83b8d8976d48.md)                                                                 | arxiv  |
-| 2026-09-30T17:59:56+00:00 | arxiv:2609.40361v1 | [Ranking-Aware Prompt Optimization for Multimodal Clinical Diagnosis](papers/arxiv-2609-40361v1--10531682b91f.md)                                                                                          | arxiv  |
-| 2026-09-30T15:13:40+00:00 | arxiv:2609.39927v1 | [AdaGEPA: Adaptive Feedback Allocation for Reflective Prompt Optimization](papers/arxiv-2609-39927v1--16abc8accaf6.md)                                                                                     | arxiv  |
 
 <!-- papers-index:end -->
 
