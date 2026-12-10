@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="13.95" height="24.948" viewBox="0 0 13.95 24.948">
+<defs>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 0 0.0195312 L 13.898438 0.0195312 L 13.898438 24.878906 L 0 24.878906 Z M 0 0.0195312 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 0 0 L 72 0 L 72 72 L 0 72 Z M 0 0 "/>
+</clipPath>
+<clipPath id="clip-2">
+<rect x="0" y="0" width="72" height="72"/>
+</clipPath>
+<g id="source-5" clip-path="url(#clip-2)">
+<g clip-path="url(#clip-1)">
+<rect x="-3.069" y="-30.43656" width="20.088" height="35.92512" fill="rgb(75.341797%, 23.872375%, 24.165344%)" fill-opacity="1"/>
+<path fill-rule="nonzero" fill="rgb(75.341797%, 23.872375%, 24.165344%)" fill-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(100%, 100%, 100%)" stroke-opacity="1" stroke-miterlimit="10" d="M -36 36 L 36 -36 M -30 42 L 42 -30 M -24 48 L 48 -24 M -18 54 L 54 -18 M -12 60 L 60 -12 M -6 66 L 66 -6 M 0 72 L 72 0 M 6 78 L 78 6 M 12 84 L 84 12 M 18 90 L 90 18 M 24 96 L 96 24 M 30 102 L 102 30 M 36 108 L 108 36 "/>
+</g>
+</g>
+<pattern id="pattern-0" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72" viewBox="0 0 72 72" patternTransform="matrix(1, 0, 0, 1, 0, 24.948)">
+<use xlink:href="#source-5"/>
+</pattern>
+</defs>
+<g clip-path="url(#clip-0)">
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 0 24.878906 L 13.898438 24.878906 L 13.898438 0.0195312 L 0 0.0195312 Z M 0 24.878906 "/>
+<path fill-rule="nonzero" fill="url(#pattern-0)" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(100%, 100%, 100%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -0.00136828 L 13.948253 -0.00136828 L 13.948253 24.947108 L 0 24.947108 Z M 0 -0.00136828 " transform="matrix(0.996429, 0, 0, -0.996429, 0, 24.877543)"/>
+</g>
+</svg>
