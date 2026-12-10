@@ -313,6 +313,8 @@ requires explicit edge-case handling \[3\]. The summary therefore
 recommends how to fix the boundary, such as tightening or loosening the
 condition that separates the two behaviors.
 
+![](arxiv-2612-06387v1--b6c1deffb4ad.figures/figure-1.svg)
+
 Fig. 1: The complete UPO workflow. The four agent types, orchestrator,
 investigation, revision, and reader, are displayed in purple.
 $`\times N`$ indicates parallel reader or revision agents. The toolset
@@ -539,6 +541,8 @@ at a medium reasoning effort. Appendix B reports all additional
 parameters used in the three methods. All methods began their
 optimization from the same seed instruction sets, which can be found in
 Appendix F.
+
+![](arxiv-2612-06387v1--b6c1deffb4ad.figures/figure-2.svg)
 
 Fig. 2: Error reduction vs. required review units on the tested
 benchmarks. Each column contains the plots for one benchmark and each
