@@ -111,6 +111,8 @@ immediate benefit of human interpretability, and might also help
 alleviate overfitting and other issues associated with spurious
 correlations.
 
+![](arxiv-2205-10782v1--41f3dcbaaeec.figures/figure-1.svg)
+
 Figure 1: An example of instruction induction for the task of formality
 style transfer. Left: the standard in-context learning setting; given
 five demonstrations, complete the sixth. Right: instruction induction;
@@ -324,10 +326,14 @@ et al., 2022a; Ouyang et al., 2022), and due to the relative clarity of
 our tasks, we expect correct instructions to yield high execution
 accuracy when using a sufficiently powerful execution model.
 
+![](arxiv-2205-10782v1--41f3dcbaaeec.figures/figure-2.svg)
+
 Figure 2: Average BERTScores of model-generated instructions for each
 task, compared to the performance of the control group’s
 manually-authored instructions. The BERTScore for each instruction is
 computed using the human gold annotations as references.
+
+![](arxiv-2205-10782v1--41f3dcbaaeec.figures/figure-3.svg)
 
 Figure 3: Average execution accuracy of model-generated instructions for
 each task, compared to the execution accuracy measured for human-written
