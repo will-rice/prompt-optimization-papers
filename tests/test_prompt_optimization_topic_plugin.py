@@ -111,12 +111,90 @@ GATE_PAPERS = json.loads(
             "Prompt search strategies for long-lived particles.",
             TopicDecision(False, "missing prompt optimization signal"),
         ),
+        (
+            "Structured Teams of Agents for Prompt Optimization",
+            "Agents with distinct roles critique and rewrite the prompt.",
+            TopicDecision(True, "accepted by title"),
+        ),
+        (
+            "Microsoft PromptWizard: Task-Aware Prompt Optimization",
+            "PromptWizard refines instructions and in-context examples.",
+            TopicDecision(True, "accepted by title"),
+        ),
+        (
+            "Large Language Models as Optimizers",
+            "Structured teams of LLM agents perform prompt optimization; the"
+            " optimized prompts beat Microsoft's prompt optimization baseline.",
+            TopicDecision(True, "accepted by abstract"),
+        ),
     ],
 )
 def test_keyword_decision_applies_prompt_optimization_rule(
     paper: Paper, title: str, abstract: str, decision: TopicDecision
 ) -> None:
     candidate = paper.model_copy(update={"title": title, "abstract": abstract})
+
+    assert keyword_decision(candidate) == decision
+
+
+PROMPT_ENHANCER_TITLE = (
+    "Prune to Expand: Training Prompt Enhancers with Less to Imitate"
+)
+PROMPT_ENHANCER_ABSTRACT = (
+    "Prompt enhancement (PE) refines concise user prompts into detailed"
+    " descriptions to improve the compositional aesthetics of generated images"
+    " while preserving user intent."
+)
+TEXT_ABSTRACT = "We optimize the instructions an LLM follows on reasoning tasks."
+
+
+@pytest.mark.parametrize(
+    ("abstract", "categories", "decision"),
+    [
+        (
+            PROMPT_ENHANCER_ABSTRACT,
+            ("cs.CV",),
+            TopicDecision(False, "image category cs.CV, vision term count 1"),
+        ),
+        (
+            PROMPT_ENHANCER_ABSTRACT,
+            ("cs.AI", "cs.CV"),
+            TopicDecision(False, "image category cs.CV, vision term count 1"),
+        ),
+        (
+            TEXT_ABSTRACT,
+            ("cs.CV",),
+            TopicDecision(False, "image category cs.CV, vision term count 0"),
+        ),
+        (
+            PROMPT_ENHANCER_ABSTRACT + " Images from a diffusion model are scored.",
+            ("cs.AI",),
+            TopicDecision(False, "vision term count 3, first: images"),
+        ),
+        (
+            PROMPT_ENHANCER_ABSTRACT,
+            ("cs.AI", "cs.CL"),
+            TopicDecision(True, "accepted by title"),
+        ),
+        (TEXT_ABSTRACT, ("cs.CV", "cs.LG"), TopicDecision(True, "accepted by title")),
+    ],
+)
+def test_keyword_decision_rejects_prompts_for_image_models(
+    paper: Paper, abstract: str, categories: tuple[str, ...], decision: TopicDecision
+) -> None:
+    """Prompt-titled papers for image models are rejected whatever the category order.
+
+    Stored categories are sorted, so cs.CV is one signal by membership: with a
+    vision term, or as the only category. Three vision terms reject without it.
+    One term in a text-model paper is a side application, as in core papers.
+    """
+    candidate = paper.model_copy(
+        update={
+            "title": PROMPT_ENHANCER_TITLE,
+            "abstract": abstract,
+            "categories": categories,
+        }
+    )
 
     assert keyword_decision(candidate) == decision
 

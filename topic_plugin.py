@@ -7,8 +7,10 @@ Learned continuous prompts (soft prompts, prefix tuning), prompts for image,
 video, audio and vision models, and adversarial prompt search (jailbreaks,
 attacks) are out of scope.
 
-A paper must pass two checks. The keyword rule: a title that names the task or
-a known method is enough; otherwise the abstract must avoid attack and
+A paper must pass two checks. The keyword rule: a paper that names vision terms
+three times, or is listed in an image, video or audio category and names one or
+has no other category, is out; a title that names the task or a
+known method is enough; otherwise the abstract must avoid attack and
 continuous-prompt terms and name the task or a method at least twice, and the
 title must still be about prompts or optimization. The similarity gate: the
 paper's title and abstract must be close to at least one paper in
@@ -45,11 +47,34 @@ CONTINUOUS_PHRASES = (
     "visual prompt",
 )
 
+# Phrases start at a word boundary, so "structured teams" is not "red team" and
+# "Microsoft PromptWizard" is not "soft prompt".
+EXCLUDED_PHRASES = re.compile(
+    r"\b(" + "|".join(ATTACK_PHRASES + CONTINUOUS_PHRASES) + ")"
+)
+
+# arXiv categories of image, video and audio papers. Stored categories are
+# sorted, so the primary category is unknown: membership is one signal, never
+# position.
+EXCLUDED_CATEGORIES = frozenset(
+    ("cs.CV", "eess.IV", "cs.GR", "cs.MM", "cs.SD", "eess.AS")
+)
+
+# Terms that put a paper's prompts in front of an image or vision model, counted
+# in the title and abstract. Every core paper names them at most once, as a side
+# application (APOHF, PIN, PLUM).
+VISION_TERMS = re.compile(
+    r"\b(images?|visual|vision|video|clip|vlms?|vision-language|segmentation"
+    r"|segment anything|sam|text-to-(image|video|3d)|diffusion|pixels?|photos?)\b"
+)
+VISION_MENTIONS = 3
+
 # Titles naming these are out of scope whatever else they say: attacks,
 # continuous prompts, and prompts for models other than language models.
 TITLE_EXCLUSION = re.compile(
-    "|".join(ATTACK_PHRASES)
-    + r"|attack|soft prompt|soft and hard prompt|continuous prompt|prefix[ -]tuning"
+    r"\b("
+    + "|".join(ATTACK_PHRASES)
+    + r"|attack|soft prompt|soft and hard prompt|continuous prompt|prefix[ -]tuning)"
     r"|segment anything|\bsam\b|text-to-(image|video|3d|music|speech)|\bt2[iv]\b"
     r"|\b(image|video|audio|diffusion|vision|visual)\b|(?<!prompt )segmentation"
     r"|anomaly detection|\bclip\b"
@@ -132,14 +157,22 @@ def keyword_decision(paper: Paper) -> TopicDecision:
     excluded_title = TITLE_EXCLUSION.search(title)
     if excluded_title is not None:
         return TopicDecision(False, f"title matched excluded term: {excluded_title[0]}")
+    vision = [match[0] for match in VISION_TERMS.finditer(text)]
+    image_categories = sorted(EXCLUDED_CATEGORIES.intersection(paper.categories))
+    if image_categories and (vision or set(paper.categories) <= EXCLUDED_CATEGORIES):
+        return TopicDecision(
+            False,
+            f"image category {image_categories[0]}, vision term count {len(vision)}",
+        )
+    if len(vision) >= VISION_MENTIONS:
+        return TopicDecision(
+            False, f"vision term count {len(vision)}, first: {vision[0]}"
+        )
     if TITLE_PATTERN.search(title):
         return TopicDecision(True, "accepted by title")
-    excluded = next(
-        (phrase for phrase in ATTACK_PHRASES + CONTINUOUS_PHRASES if phrase in text),
-        None,
-    )
+    excluded = EXCLUDED_PHRASES.search(text)
     if excluded is not None:
-        return TopicDecision(False, f"matched excluded term: {excluded}")
+        return TopicDecision(False, f"matched excluded term: {excluded[0]}")
     if len(TASK_PATTERN.findall(text)) < ABSTRACT_MENTIONS:
         return TopicDecision(False, "missing prompt optimization signal")
     if not TOPICAL_TITLE.search(title):
