@@ -9,7 +9,7 @@ https://www.alphaxiv.org/shared/folder/019ff645-c897-7d17-a979-3f9774ca652c
 
 # Papers
 
-The 30 most recent of 473 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 449 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                                      | Source |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
@@ -20,7 +20,6 @@ The 30 most recent of 473 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-11-26T13:15:28+00:00 | arxiv:2611.36061v1 | [Simplicity is Enough: ReAct Agents for Prompt Optimization](papers/arxiv-2611-36061v1--83b63ce4fc32.md)                                                                                                   | arxiv  |
 | 2026-11-25T22:38:00+00:00 | arxiv:2611.35282v1 | [Prompt Optimization Makes Reward Hacking Legible](papers/arxiv-2611-35282v1--44130d3544db.md)                                                                                                             | arxiv  |
 | 2026-11-25T17:29:33+00:00 | arxiv:2611.34760v1 | [One Model, Many Modes: Evolving System Prompt Ensembles for Creative Generation](papers/arxiv-2611-34760v1--508b343b375a.md)                                                                              | arxiv  |
-| 2026-11-20T07:28:45+00:00 | arxiv:2611.27229v1 | [Prune to Expand: Training Prompt Enhancers with Less to Imitate](papers/arxiv-2611-27229v1--d0c9dffcb852.md)                                                                                              | arxiv  |
 | 2026-11-17T11:22:27+00:00 | arxiv:2611.22605v1 | [Simplicity Goes Far: Auditing Prompt Optimizers with Demonstration-Conditioned Prompt Search](papers/arxiv-2611-22605v1--408a23dd3c27.md)                                                                 | arxiv  |
 | 2026-11-15T17:45:49+00:00 | arxiv:2611.20156v1 | [Risk-certified prompt optimization for LLM-as-a-judge guardrails](papers/arxiv-2611-20156v1--82df10ed72ae.md)                                                                                             | arxiv  |
 | 2026-11-12T07:25:46+00:00 | arxiv:2611.16414v1 | [Small Language Models for Inference-Capability Routing: Effects of Model Capacity and Prompt Optimization on Downstream Quality and Efficiency](papers/arxiv-2611-16414v1--e899453ad608.md)               | arxiv  |
@@ -43,6 +42,7 @@ The 30 most recent of 473 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-10-08T07:06:52+00:00 | arxiv:2610.11373v1 | [From a Prompt to Repertoires: Evolving Functional REpertoires Enable LLM Continual Learning](papers/arxiv-2610-11373v1--475c822a2ad6.md)                                                                  | arxiv  |
 | 2026-10-07T05:45:25+00:00 | arxiv:2610.09489v1 | [Goldsmith: Gold-Loss-Guided Definition Optimization with an Agentic Annotation Harness](papers/arxiv-2610-09489v1--d430dd5ae81d.md)                                                                       | arxiv  |
 | 2026-10-06T14:15:44+00:00 | arxiv:2610.08405v1 | [Learning from Failures: A Failure-Driven Prompt Refinement for LLM-Based Vulnerability Analysis](papers/arxiv-2610-08405v1--7599ca471623.md)                                                              | arxiv  |
+| 2026-10-06T02:59:54+00:00 | arxiv:2610.07663v1 | [Joint Workflow and Prompt Optimization for User Behavior Simulation](papers/arxiv-2610-07663v1--b116182f41bb.md)                                                                                          | arxiv  |
 
 <!-- papers-index:end -->
 
