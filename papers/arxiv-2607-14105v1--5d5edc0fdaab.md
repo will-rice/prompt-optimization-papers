@@ -145,6 +145,8 @@ An example of these two scenarios is shown in Figure 4.
 
 (b) Task-Specific Guideline
 
+![](arxiv-2607-14105v1--5d5edc0fdaab.figures/figure-1.svg)
+
 (c) Generic vs. Task-Specific
 
 Figure 1: Task-specific guidelines. (a) Users lack concrete direction on
@@ -544,6 +546,8 @@ MMLU-Math-Abstain, 92.7% on GSM8K-Abstain, and 5.9% on MediQ-Initial,
 while improving task performance, indicating that AGOPS prompts are
 better-specified.
 
+![](arxiv-2607-14105v1--5d5edc0fdaab.figures/figure-2.svg)
+
 Figure 5: Prompts written with task-specific guidelines are
 better-specified. (a) Task performance on non-abstention responses for
 question-answering tasks, averaged over three trials. (b) Response
@@ -598,6 +602,8 @@ Overall, information seeking based on our guidelines leads to
 substantial downstream task performance boost, consistently across all
 benchmarks, with major gains on MBPP-Incomplete, approximately +33
 Pass@1, and +14 accuracy points on GSM8K-Abstain after 10 turns.
+
+![](arxiv-2607-14105v1--5d5edc0fdaab.figures/figure-3.svg)
 
 Figure 6: Guidelines help information seeking. Embedding guidelines in
 the system prompt enables models to detect underspecification and ask
@@ -1321,6 +1327,8 @@ unconstrained prompt guideline optimizer finds guidelines to enforce the
 reference answer. In practice, we observe that this behavior often
 coincides with a higher prompt answer overlap (Figure 12(a)).
 
+![](arxiv-2607-14105v1--5d5edc0fdaab.figures/figure-4.svg)
+
 (a) MBPP-Incomplete
 
 • Require the assistant to implement \*\*every function present in the
@@ -1389,11 +1397,19 @@ LLM-as-a-judge \[63\] could complement surface-level detection but are
 prohibitively costly at scale during optimization. We leave exploring
 more efficient behavioral methods for leakage detection to future work.
 
+![](arxiv-2607-14105v1--5d5edc0fdaab.figures/figure-5.svg)
+
 (a) MMLU-Math-Abstain
+
+![](arxiv-2607-14105v1--5d5edc0fdaab.figures/figure-6.svg)
 
 (b) GSM8K-Abstain
 
+![](arxiv-2607-14105v1--5d5edc0fdaab.figures/figure-7.svg)
+
 (c) MediQ-Initial
+
+![](arxiv-2607-14105v1--5d5edc0fdaab.figures/figure-8.svg)
 
 (d) MBPP-Incomplete
 
@@ -1438,7 +1454,11 @@ experiments.
 
 ### B.2 Impact on Optimization
 
+![](arxiv-2607-14105v1--5d5edc0fdaab.figures/figure-9.svg)
+
 (a) Direct Leakage
+
+![](arxiv-2607-14105v1--5d5edc0fdaab.figures/figure-10.svg)
 
 (b) Indirect Leakage
 
@@ -1465,11 +1485,19 @@ optimization. The prompt gives away the conclusion of the reference
 answer as marked in red. (d) Same GSM8K task after constraining the
 guideline optimization.
 
+![](arxiv-2607-14105v1--5d5edc0fdaab.figures/figure-11.svg)
+
 (a) MMLU-Math-Abstain
+
+![](arxiv-2607-14105v1--5d5edc0fdaab.figures/figure-12.svg)
 
 (b) GSM8K-Abstain
 
+![](arxiv-2607-14105v1--5d5edc0fdaab.figures/figure-13.svg)
+
 (c) MediQ-Initial
+
+![](arxiv-2607-14105v1--5d5edc0fdaab.figures/figure-14.svg)
 
 (d) MBPP-Incomplete
 
@@ -1560,7 +1588,11 @@ abstention rates remain lower for well-specified and augmented prompts
 than for underspecified ones, confirming that the improvement reflects
 selective identification of missing information.
 
+![](arxiv-2607-14105v1--5d5edc0fdaab.figures/figure-15.svg)
+
 (a) Impact of Sys. Prompt
+
+![](arxiv-2607-14105v1--5d5edc0fdaab.figures/figure-16.svg)
 
 (b) Impact of User Prompt
 
