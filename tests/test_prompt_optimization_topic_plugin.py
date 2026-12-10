@@ -137,27 +137,61 @@ def test_keyword_decision_applies_prompt_optimization_rule(
     assert keyword_decision(candidate) == decision
 
 
+PROMPT_ENHANCER_TITLE = (
+    "Prune to Expand: Training Prompt Enhancers with Less to Imitate"
+)
+PROMPT_ENHANCER_ABSTRACT = (
+    "Prompt enhancement (PE) refines concise user prompts into detailed"
+    " descriptions to improve the compositional aesthetics of generated images"
+    " while preserving user intent."
+)
+TEXT_ABSTRACT = "We optimize the instructions an LLM follows on reasoning tasks."
+
+
 @pytest.mark.parametrize(
-    ("categories", "decision"),
+    ("abstract", "categories", "decision"),
     [
-        (("cs.CV",), TopicDecision(False, "primary category out of scope: cs.CV")),
-        (("cs.CL", "cs.CV"), TopicDecision(True, "accepted by title")),
+        (
+            PROMPT_ENHANCER_ABSTRACT,
+            ("cs.CV",),
+            TopicDecision(False, "image category cs.CV, vision term count 1"),
+        ),
+        (
+            PROMPT_ENHANCER_ABSTRACT,
+            ("cs.AI", "cs.CV"),
+            TopicDecision(False, "image category cs.CV, vision term count 1"),
+        ),
+        (
+            TEXT_ABSTRACT,
+            ("cs.CV",),
+            TopicDecision(False, "image category cs.CV, vision term count 0"),
+        ),
+        (
+            PROMPT_ENHANCER_ABSTRACT + " Images from a diffusion model are scored.",
+            ("cs.AI",),
+            TopicDecision(False, "vision term count 3, first: images"),
+        ),
+        (
+            PROMPT_ENHANCER_ABSTRACT,
+            ("cs.AI", "cs.CL"),
+            TopicDecision(True, "accepted by title"),
+        ),
+        (TEXT_ABSTRACT, ("cs.CV", "cs.LG"), TopicDecision(True, "accepted by title")),
     ],
 )
-def test_keyword_decision_rejects_image_model_categories(
-    paper: Paper, categories: tuple[str, ...], decision: TopicDecision
+def test_keyword_decision_rejects_prompts_for_image_models(
+    paper: Paper, abstract: str, categories: tuple[str, ...], decision: TopicDecision
 ) -> None:
-    """A prompt-titled paper whose primary category is computer vision is rejected.
+    """Prompt-titled papers for image models are rejected whatever the category order.
 
-    The title alone passes the title rule; 2611.27229 is about prompts for image
-    generators.
+    Stored categories are sorted, so cs.CV is one signal by membership: with a
+    vision term, or as the only category. Three vision terms reject without it.
+    One term in a text-model paper is a side application, as in core papers.
     """
     candidate = paper.model_copy(
         update={
-            "title": "Prune to Expand: Training Prompt Enhancers with Less to Imitate",
-            "abstract": "Prompt enhancement (PE) refines concise user prompts into"
-            " detailed descriptions to improve the compositional aesthetics of"
-            " generated images while preserving user intent.",
+            "title": PROMPT_ENHANCER_TITLE,
+            "abstract": abstract,
             "categories": categories,
         }
     )
