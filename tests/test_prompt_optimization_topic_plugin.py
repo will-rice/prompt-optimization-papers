@@ -111,12 +111,56 @@ GATE_PAPERS = json.loads(
             "Prompt search strategies for long-lived particles.",
             TopicDecision(False, "missing prompt optimization signal"),
         ),
+        (
+            "Structured Teams of Agents for Prompt Optimization",
+            "Agents with distinct roles critique and rewrite the prompt.",
+            TopicDecision(True, "accepted by title"),
+        ),
+        (
+            "Microsoft PromptWizard: Task-Aware Prompt Optimization",
+            "PromptWizard refines instructions and in-context examples.",
+            TopicDecision(True, "accepted by title"),
+        ),
+        (
+            "Large Language Models as Optimizers",
+            "Structured teams of LLM agents perform prompt optimization; the"
+            " optimized prompts beat Microsoft's prompt optimization baseline.",
+            TopicDecision(True, "accepted by abstract"),
+        ),
     ],
 )
 def test_keyword_decision_applies_prompt_optimization_rule(
     paper: Paper, title: str, abstract: str, decision: TopicDecision
 ) -> None:
     candidate = paper.model_copy(update={"title": title, "abstract": abstract})
+
+    assert keyword_decision(candidate) == decision
+
+
+@pytest.mark.parametrize(
+    ("categories", "decision"),
+    [
+        (("cs.CV",), TopicDecision(False, "primary category out of scope: cs.CV")),
+        (("cs.CL", "cs.CV"), TopicDecision(True, "accepted by title")),
+    ],
+)
+def test_keyword_decision_rejects_image_model_categories(
+    paper: Paper, categories: tuple[str, ...], decision: TopicDecision
+) -> None:
+    """A prompt-titled paper whose primary category is computer vision is rejected.
+
+    The title alone passes the title rule; 2611.27229 is about prompts for image
+    generators.
+    """
+    candidate = paper.model_copy(
+        update={
+            "title": "Prune to Expand: Training Prompt Enhancers with Less to Imitate",
+            "abstract": "Prompt enhancement (PE) refines concise user prompts into"
+            " detailed descriptions to improve the compositional aesthetics of"
+            " generated images while preserving user intent.",
+            "categories": categories,
+        }
+    )
 
     assert keyword_decision(candidate) == decision
 
