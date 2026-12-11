@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/019ff645-c897-7d17-a979-3f9774ca652c
 
 # Papers
 
-The 30 most recent of 449 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 451 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                                      | Source |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-10T03:32:52+00:00 | arxiv:2612.16044v1 | [STextGrad: Stable TextGrad for Open-Ended Generation via Textual Gradient Magnitudes and Batch Gradient Accumulation](papers/arxiv-2612-16044v1--5e7c4769e6b6.md)                                         | arxiv  |
+| 2026-12-10T01:27:14+00:00 | arxiv:2612.15968v1 | [MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning](papers/arxiv-2612-15968v1--9eb0c91086fa.md)                                                                         | arxiv  |
 | 2026-12-06T14:50:14+00:00 | arxiv:2612.09781v1 | [Past the Plateau: Offline Optimization of Already-Strong Prompts](papers/arxiv-2612-09781v1--9947f43b082e.md)                                                                                             | arxiv  |
 | 2026-12-03T18:27:22+00:00 | arxiv:2612.06387v1 | [Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories](papers/arxiv-2612-06387v1--b6c1deffb4ad.md)                                                                       | arxiv  |
 | 2026-12-01T19:49:38+00:00 | arxiv:2612.02673v1 | [DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search](papers/arxiv-2612-02673v1--faa083f215fd.md)                                          | arxiv  |
@@ -41,8 +43,6 @@ The 30 most recent of 449 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-10-08T18:23:23+00:00 | arxiv:2610.12601v1 | [Reflective Prompt Optimization of a Deep-Research Agent: A Topic-Disjoint, Multi-Seed Protocol for Measuring Transferable Gains and Prompt-Level Overfitting](papers/arxiv-2610-12601v1--b7cff2672faa.md) | arxiv  |
 | 2026-10-08T07:06:52+00:00 | arxiv:2610.11373v1 | [From a Prompt to Repertoires: Evolving Functional REpertoires Enable LLM Continual Learning](papers/arxiv-2610-11373v1--475c822a2ad6.md)                                                                  | arxiv  |
 | 2026-10-07T05:45:25+00:00 | arxiv:2610.09489v1 | [Goldsmith: Gold-Loss-Guided Definition Optimization with an Agentic Annotation Harness](papers/arxiv-2610-09489v1--d430dd5ae81d.md)                                                                       | arxiv  |
-| 2026-10-06T14:15:44+00:00 | arxiv:2610.08405v1 | [Learning from Failures: A Failure-Driven Prompt Refinement for LLM-Based Vulnerability Analysis](papers/arxiv-2610-08405v1--7599ca471623.md)                                                              | arxiv  |
-| 2026-10-06T02:59:54+00:00 | arxiv:2610.07663v1 | [Joint Workflow and Prompt Optimization for User Behavior Simulation](papers/arxiv-2610-07663v1--b116182f41bb.md)                                                                                          | arxiv  |
 
 <!-- papers-index:end -->
 
