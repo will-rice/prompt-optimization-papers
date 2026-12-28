@@ -26,8 +26,10 @@ GATE_PAPERS = json.loads(
     [
         (
             'Automatic Prompt Optimization with "Gradient Descent" and Beam Search',
-            "Natural language gradients edit the prompt. Tasks include jailbreak"
-            " detection.",
+            (
+                "Natural language gradients edit the prompt. Tasks include jailbreak"
+                " detection."
+            ),
             TopicDecision(True, "accepted by title"),
         ),
         (
@@ -47,19 +49,25 @@ GATE_PAPERS = json.loads(
         ),
         (
             "Large Language Models as Optimizers",
-            "We propose OPRO, which describes the optimization task in natural"
-            " language. Prompts optimized by OPRO outperform human-designed ones.",
+            (
+                "We propose OPRO, which describes the optimization task in natural"
+                " language. Prompts optimized by OPRO outperform human-designed ones."
+            ),
             TopicDecision(True, "accepted by abstract"),
         ),
         (
             "Query-Dependent Prompt Evaluation and Optimization with Offline Inverse RL",
-            "Prompt optimization is costly online; offline prompt optimization"
-            " learns a reward model from existing data.",
+            (
+                "Prompt optimization is costly online; offline prompt optimization"
+                " learns a reward model from existing data."
+            ),
             TopicDecision(True, "accepted by abstract"),
         ),
         (
-            "Optimizing Instructions and Demonstrations for Multi-Stage Language"
-            " Model Programs",
+            (
+                "Optimizing Instructions and Demonstrations for Multi-Stage Language"
+                " Model Programs"
+            ),
             "We optimize the free-form instructions of each module.",
             TopicDecision(True, "accepted by title"),
         ),
@@ -70,8 +78,10 @@ GATE_PAPERS = json.loads(
         ),
         (
             "ATT3D: Amortized Text-to-3D Object Synthesis",
-            "Unlike per-prompt optimization, we amortize prompt optimization across"
-            " many text prompts.",
+            (
+                "Unlike per-prompt optimization, we amortize prompt optimization across"
+                " many text prompts."
+            ),
             TopicDecision(False, "title matched excluded term: text-to-3d"),
         ),
         (
@@ -86,8 +96,10 @@ GATE_PAPERS = json.loads(
         ),
         (
             "Learning to Prompt for Continual Learning",
-            "Learnable prompt vectors are optimized; we optimize the prompts to"
-            " instruct the model.",
+            (
+                "Learnable prompt vectors are optimized; we optimize the prompts to"
+                " instruct the model."
+            ),
             TopicDecision(False, "matched excluded term: learnable prompt"),
         ),
         (
@@ -96,8 +108,10 @@ GATE_PAPERS = json.loads(
             TopicDecision(False, "title matched excluded term: red team"),
         ),
         (
-            "Self-Prompt SAM: Medical Image Segmentation via Automatic Prompt SAM"
-            " Adaptation",
+            (
+                "Self-Prompt SAM: Medical Image Segmentation via Automatic Prompt SAM"
+                " Adaptation"
+            ),
             "Point and box prompts are generated automatically.",
             TopicDecision(False, "title matched excluded term: sam"),
         ),
@@ -123,8 +137,10 @@ GATE_PAPERS = json.loads(
         ),
         (
             "Large Language Models as Optimizers",
-            "Structured teams of LLM agents perform prompt optimization; the"
-            " optimized prompts beat Microsoft's prompt optimization baseline.",
+            (
+                "Structured teams of LLM agents perform prompt optimization; the"
+                " optimized prompts beat Microsoft's prompt optimization baseline."
+            ),
             TopicDecision(True, "accepted by abstract"),
         ),
     ],
