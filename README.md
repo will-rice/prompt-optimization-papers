@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/019ff645-c897-7d17-a979-3f9774ca652c
 
 # Papers
 
-The 30 most recent of 454 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 455 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                        | Source |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-25T04:21:03+00:00 | arxiv:2612.41747v1 | [StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization](papers/arxiv-2612-41747v1--5f667cb7b925.md)                                          | arxiv  |
 | 2026-12-14T19:15:46+00:00 | arxiv:2612.23206v1 | [Prompt Optimization for Decision Models](papers/arxiv-2612-23206v1--28628eaedb11.md)                                                                                                        | arxiv  |
 | 2026-12-14T16:46:29+00:00 | arxiv:2612.22663v1 | [Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists](papers/arxiv-2612-22663v1--f973a4eb0927.md)                            | arxiv  |
 | 2026-12-11T11:21:42+00:00 | arxiv:2612.18356v1 | [Beyond Outcome: Trajectory-Driven Prompt Optimization via Multi-Dimensional Rewards](papers/arxiv-2612-18356v1--0e2cae2433b7.md)                                                            | arxiv  |
@@ -42,7 +43,6 @@ The 30 most recent of 454 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-10-12T03:46:35+00:00 | arxiv:2610.16129v1 | [PID-Gated Continual Prompt Adaptation Under Noisy Feedback](papers/arxiv-2610-16129v1--1408988db98c.md)                                                                                     | arxiv  |
 | 2026-10-10T08:57:19+00:00 | arxiv:2610.14736v1 | [Think in Strategies, Act with Tools: Traceable Agentic Optimization for Combinatorial Problems](papers/arxiv-2610-14736v1--bd151a06ed6b.md)                                                 | arxiv  |
 | 2026-10-09T11:00:33+00:00 | arxiv:2610.13386v1 | [MoPrO-SD: Modular Prompt Optimization for Stance Detection](papers/arxiv-2610-13386v1--00316b64e9b6.md)                                                                                     | arxiv  |
-| 2026-10-09T09:38:51+00:00 | arxiv:2610.13287v1 | [Do Prompt Optimizers Break Requirements They Are Not Scored On? A Preregistered Study](papers/arxiv-2610-13287v1--a80b3df07f0a.md)                                                          | arxiv  |
 
 <!-- papers-index:end -->
 
