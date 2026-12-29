@@ -1,8 +1,8 @@
-_commit: v0.14.0
+_commit: v0.15.0
 _src_path: https://github.com/will-rice/papers-template.git
 alphaxiv_folder_id: 019ff645-c897-7d17-a979-3f9774ca652c
 extra_dependencies:
--   fastembed>=0.9.1,<0.10
+- fastembed>=0.9.1,<0.10
 project_name: Prompt Optimization Papers
 project_slug: prompt-optimization-papers
 template_version: 0.1.0
