@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/019ff645-c897-7d17-a979-3f9774ca652c
 
 # Papers
 
-The 30 most recent of 455 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 457 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                        | Source |
 | ------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-28T22:50:54+00:00 | arxiv:2612.45639v1 | [A Framework for Prompt Optimization and Translation Across Foundation Models](papers/arxiv-2612-45639v1--ff36c53a0984.md)                                                                   | arxiv  |
+| 2026-12-28T10:07:07+00:00 | arxiv:2612.44586v1 | [QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution](papers/arxiv-2612-44586v1--59a2efb76b52.md)                                                             | arxiv  |
 | 2026-12-25T04:21:03+00:00 | arxiv:2612.41747v1 | [StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization](papers/arxiv-2612-41747v1--5f667cb7b925.md)                                          | arxiv  |
 | 2026-12-14T19:15:46+00:00 | arxiv:2612.23206v1 | [Prompt Optimization for Decision Models](papers/arxiv-2612-23206v1--28628eaedb11.md)                                                                                                        | arxiv  |
 | 2026-12-14T16:46:29+00:00 | arxiv:2612.22663v1 | [Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists](papers/arxiv-2612-22663v1--f973a4eb0927.md)                            | arxiv  |
@@ -41,8 +43,6 @@ The 30 most recent of 455 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-10-13T19:15:06+00:00 | arxiv:2610.19084v1 | [Beyond Aggregate Accuracy: Item-Level Transitions in Prompt Optimization](papers/arxiv-2610-19084v1--b43c661fcbf9.md)                                                                       | arxiv  |
 | 2026-10-13T18:59:04+00:00 | arxiv:2610.19062v1 | [RLPE: Teaching LLMs to Prompt with Reinforcement Learning](papers/arxiv-2610-19062v1--4b1cb551012a.md)                                                                                      | arxiv  |
 | 2026-10-12T03:46:35+00:00 | arxiv:2610.16129v1 | [PID-Gated Continual Prompt Adaptation Under Noisy Feedback](papers/arxiv-2610-16129v1--1408988db98c.md)                                                                                     | arxiv  |
-| 2026-10-10T08:57:19+00:00 | arxiv:2610.14736v1 | [Think in Strategies, Act with Tools: Traceable Agentic Optimization for Combinatorial Problems](papers/arxiv-2610-14736v1--bd151a06ed6b.md)                                                 | arxiv  |
-| 2026-10-09T11:00:33+00:00 | arxiv:2610.13386v1 | [MoPrO-SD: Modular Prompt Optimization for Stance Detection](papers/arxiv-2610-13386v1--00316b64e9b6.md)                                                                                     | arxiv  |
 
 <!-- papers-index:end -->
 
